@@ -10,6 +10,7 @@
   <a href="https://access-hub-cloud.netlify.app"><img src="https://img.shields.io/badge/Live_App-access--hub--cloud.netlify.app-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Live App" /></a>
   <img src="https://img.shields.io/badge/SaaS_Catalog-95_Tools_Across_16_Categories-2563EB?style=for-the-badge" alt="95 SaaS Tools" />
   <img src="https://img.shields.io/badge/Security-RBAC_+_AES--256--GCM_Vault-16A34A?style=for-the-badge" alt="Security" />
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-0EA5E9?style=for-the-badge" alt="MIT License" /></a>
 </p>
 
 <p>
@@ -22,6 +23,16 @@
 </p>
 
 </div>
+
+---
+
+## Live Platform Preview
+
+<p align="center">
+  <a href="https://access-hub-cloud.netlify.app">
+    <img src="./docs/assets/access-hub-preview.png" alt="Access Hub Live SaaS Governance Platform" width="100%" />
+  </a>
+</p>
 
 ---
 
